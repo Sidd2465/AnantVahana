@@ -174,12 +174,8 @@ Our mission is to build intelligent industrial software that leverages Artificia
 
 # 👨‍💻 Developed By
 
-**Hydroforge Team**
-
-ET AI Hackathon 2.0
-
-**Primauros Technologies**
-
+**Primauros**
+**Artha Division**
 ### Above and Beyond
 
 ---
